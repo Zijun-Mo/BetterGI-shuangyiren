@@ -1,21 +1,27 @@
 [
   {
-    "name": "selectValue", // 变量名，在js内使用 settings.变量名 获取对应的配置值
-    "type": "select", // 类型
-    "label": "选项框", // 显示标签
-    "options": [ //选项
-      "选项一",
-      "选项二"
-    ]
-  },
-  {
-    "name": "inputValue",
+    "name": "fps",
     "type": "input-text",
-    "label": "文本框"
+    "label": "帧率 (FPS), 默认 60"
   },
   {
-    "name": "checkValue",
-    "type": "checkbox",
-    "label": "复选框"
+    "name": "targetFrames",
+    "type": "input-text",
+    "label": "TARGET 帧数 (目标间隔), 默认 120"
+  },
+  {
+    "name": "tolFrames",
+    "type": "input-text",
+    "label": "TOL 帧数 (±容差), 默认 10"
+  },
+  {
+    "name": "peakWindowFrames",
+    "type": "input-text",
+    "label": "PEAK_WINDOW 帧数 (峰值窗口), 默认 20"
+  },
+  {
+    "name": "pressEDelayMs",
+    "type": "input-text",
+    "label": "按下 E 前延时 (毫秒), 默认 0"
   }
 ]

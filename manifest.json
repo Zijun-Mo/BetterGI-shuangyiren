@@ -3,17 +3,14 @@
   "name": "摔门万岁",
   "version": "1.0",
   "bgi_version": "0.36.1",
-  "description": "BetterGI，琴钟摔霜役人专用",
+  "description": "BetterGI 琴钟摔霜役人专用",
   "authors": [
     {
       "name": "huiyadanli",
-      "link": "https://github.com/huiyadanli"
+      "link": "https://github.com/Zijun-Mo/BetterGI-shuangyiren"
     }
   ],
   "settings_ui": "settings.json",
   "main": "main.js",
-  "saved_files": [
-    "data/*.txt",
-    "user_data.txt"
-  ]
+  "saved_files": []
 }
